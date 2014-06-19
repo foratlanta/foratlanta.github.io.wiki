@@ -30,6 +30,7 @@ The order chart configurations appear in this file is the order they will appear
   group-description:
   charts:
     - title:
+      summary:
       description:
       note:
       datasource:

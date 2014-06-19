@@ -9,6 +9,7 @@ There are several fields that control the grouping of charts, which data to use 
 ### Chart Configuration Fields
 The order chart configurations appear in this file is the order they will appear on the page. For each chart in the group there are fields which control which data to use and how it appears:
 - **title**: Title for this chart. Shown above the chart.
+- **summary**: A more descriptive title of the chart. Shown above the chart.
 - **description**: Description of this chart. Shown below the chart.
 - **note**: Any notes to help describe the data or chart. Shown below the chart in smaller font.
 - **datasource**: Should match the Chart column from the [data file](The-Data-File)

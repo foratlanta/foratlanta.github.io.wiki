@@ -14,7 +14,7 @@ The order chart configurations appear in this file is the order they will appear
 - **note**: Any notes to help describe the data or chart. Shown below the chart in smaller font.
 - **size**: The width of the chart on the page. There are four options: 'full','twothirds','half', and 'third'.
 - **datasource**: Should match the Chart column from the [data file](The-Data-File)
-- **targetBenchmark**: A numerical value either a number or decimal percentage that a line is drawn to show a benchmark. 
+- **targetBenchmark**: A numerical or decimal value that determines where a line is drawn to show a benchmark relative to the axis. The number or decimal must be with the range of the axis (e.g if the axis is 220 to 570, value below 220 or above 570 are invalid). 
 - **targetLabel**: This is a label that is placed above the line drawn for reference.
 - **targetSeries**: This is the series that it should be drawn against.  It will default to the first series if nothing is chosen.  If you have set your label to a decimal percentage and the series you have chosen is not of percentage, you will not see the line.
 - **series-grouping**: Whether to group multiple Metrics in the chart. Options are: 'true', 'false'

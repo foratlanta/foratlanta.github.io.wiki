@@ -6,6 +6,7 @@ All data is stored in a CSV file at `/data/data.csv`. The fields used are:
 - Volume: Integer representation of the datapoint. Will always be shown on the Y axis. (e.g. 4128, -23)
 - Result: Decimal representation of the datapoint. Will always be shown on the Y axis. (e.g. .63)
 - Explanation: This is a brief explanation for a particular value in a chart.  This will be shown on hover under the normal hover state data.
+
 ### Sample Data
 ```
 Department,Chart,Metric,Date,Volume,Result,Explanation

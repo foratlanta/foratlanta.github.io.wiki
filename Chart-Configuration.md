@@ -12,17 +12,26 @@ The order chart configurations appear in this file is the order they will appear
 - **summary**: A more descriptive title of the chart. Shown above the chart.
 - **description**: Description of this chart. Shown below the chart.
 - **note**: Any notes to help describe the data or chart. Shown below the chart in smaller font.
-- **datasource**: Should match the Chart column from the [data file](The-Data-File)
 - **size**: The width of the chart on the page. There are four options: 'full','twothirds','half', and 'third'.
+- **datasource**: Should match the Chart column from the [data file](The-Data-File)
+- **targetBenchmark**: A numerical value either a number or decimal percentage that a line is drawn to show a benchmark. 
+- **targetLabel**: This is a label that is placed above the line drawn for reference.
+- **targetSeries**: This is the series that it should be drawn against.  It will default to the first series if nothing is chosen.  If you have set your label to a decimal percentage and the series you have chosen is not of percentage, you will not see the line.
 - **series-grouping**: Whether to group multiple Metrics in the chart. Options are: 'true', 'false'
 - **series1-metric**: Whether to the Volume or Result column from the [data file](The-Data-File). Options are: 'Volume' and 'Result'.
 - **series1-type**: What type of chart to draw. Options are: column, line, spline, area.
 - **series1-format**: The format of the data in this series. Options are: number, percentage.
 - **series1-label**: This will display in the chart as the label on the Y axis.
+- **series1-min**: A numerical value either a number or decimal percentage that represents the minimum of the series. All charts are snapped to a grid for alignment between both parallel y axis.  Minimums can be set to gridlines on either of the y axis shown.  If your minimum isn't working and you have two series, then try adding a maximum to whichever series you haven't. Keep min values as close to the numerical values of the yaxis you are targeting in order for them to work.
+- **series1-max**: A numerical value either a number or decimal percentage that represents the maximum of the series. All charts are snapped to a grid for alignment between both parallel y axis.  Maximums can be set to gridlines on either of the y axis shown.  If your maximum isn't working and you have two series, then try adding a minimum to whichever series you haven't. Keep max values as close to the numerical values of the yaxis you are targeting in order for them to work.
+- **series1-useCsvMetricForXaxisLabel**: This is a boolean value of either "true" or "false" without the quotes.  If it is true, then the chart will not only display the metric from the csv on hover, it will also use that for the legend.  If it is false or blank, it will default to the original intended use.
 - **series2-metric** (optional): Same as series1-metric, but for the second series.
 - **series2-type** (optional): Same as series1-type, but for the second series.
 - **series2-format** (optional): The format of the data in this series. Options are: number, percentage.
 - **series2-label** (optional): Same as series1-label, but for the second series.
+- **series1-min**: A numerical value either a number or decimal percentage that represents the minimum of the series. All charts are snapped to a grid for alignment between both parallel y axis.  Minimums can be set to gridlines on either of the y axis shown.  If your minimum isn't working and you have two series, then try adding a maximum to whichever series you haven't. Keep min values as close to the numerical values of the yaxis you are targeting in order for them to work.
+- **series1-max**: A numerical value either a number or decimal percentage that represents the maximum of the series. All charts are snapped to a grid for alignment between both parallel y axis.  Maximums can be set to gridlines on either of the y axis shown.  If your maximum isn't working and you have two series, then try adding a minimum to whichever series you haven't. Keep max values as close to the numerical values of the yaxis you are targeting in order for them to work.
+- **series1-useCsvMetricForXaxisLabel**: This is a boolean value of either "true" or "false" without the quotes.  If it is true, then the chart will not only display the metric from the csv on hover, it will also use that for the legend.  If it is false or blank, it will default to the original intended use.
 
 ### Sample Empty Configuration File
 ```

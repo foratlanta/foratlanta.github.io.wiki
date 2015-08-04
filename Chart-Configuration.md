@@ -44,23 +44,39 @@ The order chart configurations appear in this file is the order they will appear
       note:
       datasource:
       size:
+      targetBenchmark:
+      targetLabel:
+      targetSeries:
       series-grouping:
       series1-metric:
       series1-type:
       series1-label:
+      series1-min:
+      series1-max:
+      series1-useCsvMetricForXaxisLabel:
       series2-metric:
       series2-type:
       series2-label:
+      series2-min:
+      series2-max:
+      series2-useCsvMetricForXaxisLabel:
 
     - title:
       description:
       note:
       datasource:
       size:
+      targetBenchmark:
+      targetLabel:
+      targetSeries:
       series-grouping:
       series1-metric:
       series1-type:
       series1-label:
+      series1-min:
+      series1-max:
+      series1-useCsvMetricForXaxisLabel:
+
 ```
 #### Important Notes:
 - Each _group_ section and _chart_ section should begin with a hyphen `-`. 
